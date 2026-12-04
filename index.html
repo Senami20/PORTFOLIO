@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kehinde Kuton — Frontend Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Kehinde Kuton, a Frontend Developer building clean, responsive, and accessible web applications with React, JavaScript, and Tailwind CSS."
+    />
+
+    <!-- Open Graph / SEO -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kehinde Kuton — Frontend Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore Kehinde Kuton's frontend development projects, skills, and learning journey in React, JavaScript, and HTML/CSS."
+    />
+    <meta property="og:image" content="/images/portrait.jpg" />
+    <meta name="theme-color" content="#0B0F0E" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Preload self-hosted Author heading font + Cabinet Grotesk from Fontshare -->
+    <link rel="preload" href="/fonts/Author-Semibold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Author-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @font-face {
+        font-family: 'Author';
+        src: url('/fonts/Author-Medium.woff2') format('woff2');
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Author';
+        src: url('/fonts/Author-Semibold.woff2') format('woff2');
+        font-weight: 600;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Author';
+        src: url('/fonts/Author-Bold.woff2') format('woff2');
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-[#111111] dark:bg-[#0D0D0F] dark:text-[#F5F5F7] antialiased selection:bg-[#F05A28]/20 selection:text-[#F05A28]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

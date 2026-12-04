@@ -1,0 +1,288 @@
+{
+  "profile": {
+    "name": "Kehinde Kuton",
+    "brandEyebrow": "PORTFOLIO",
+    "displayName": "Kehinde",
+    "role": "Frontend Developer",
+    "tagline": "I'm Kehinde Kuton, a growing frontend developer building clean, responsive, and accessible web applications with React, JavaScript, and Tailwind CSS.",
+    "email": "hello@kehindekuton.dev",
+    "phone": "+234 800 123 4567",
+    "location": "Lagos, Nigeria",
+    "cvUrl": "/cv-kehinde.html",
+    "portraitUrl": "/images/portrait.jpg",
+    "availability": "Open to internships & junior frontend roles"
+  },
+  "heroPills": [
+    {
+      "label": "See my work",
+      "href": "#projects"
+    },
+    {
+      "label": "My skills",
+      "href": "#skills"
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact"
+    }
+  ],
+  "toolStrip": [
+    "React",
+    "JavaScript",
+    "Tailwind CSS",
+    "HTML & CSS",
+    "Git",
+    "Vite"
+  ],
+  "about": {
+    "eyebrow": "Who am I?",
+    "headline": "I'm Kehinde Kuton, a growing Frontend Developer",
+    "bio": [
+      "Over the past year, I have focused on turning real-world ideas into clean, responsive web interfaces using HTML5, CSS3, JavaScript, React, and Tailwind CSS. I care deeply about semantic markup, mobile-first layouts, and writing readable, maintainable components.",
+      "Every project I build sharpens my understanding of state management, REST APIs, keyboard accessibility, and Git workflows as I grow toward contributing to collaborative engineering teams."
+    ],
+    "details": [
+      {
+        "label": "Name",
+        "value": "Kehinde Kuton"
+      },
+      {
+        "label": "From",
+        "value": "Lagos, Nigeria"
+      },
+      {
+        "label": "Experience",
+        "value": "1+ Year"
+      },
+      {
+        "label": "Email",
+        "value": "hello@kehindekuton.dev"
+      }
+    ]
+  },
+  "stats": [
+    {
+      "value": "1+",
+      "label": "Year of hands-on frontend development experience"
+    },
+    {
+      "value": "12+",
+      "label": "Responsive web projects & practice builds completed"
+    },
+    {
+      "value": "100%",
+      "label": "Commitment to clean code and mobile-first layouts"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "iconName": "Code2",
+      "description": "Building responsive, accessible interfaces with modern web standards, reusable components, and clean styling.",
+      "items": [
+        { "name": "React", "level": 78 },
+        { "name": "JavaScript (ES6+)", "level": 80 },
+        { "name": "HTML5 & CSS3", "level": 88 },
+        { "name": "Tailwind CSS", "level": 84 }
+      ]
+    },
+    {
+      "category": "Tools",
+      "iconName": "Wrench",
+      "description": "Everyday development setup for version control, fast local builds, debugging, and shipping static web apps.",
+      "items": [
+        { "name": "Git & GitHub", "level": 78 },
+        { "name": "VS Code", "level": 85 },
+        { "name": "Vite", "level": 76 },
+        { "name": "Chrome DevTools", "level": 80 }
+      ]
+    },
+    {
+      "category": "Soft Skills",
+      "iconName": "Users",
+      "description": "Habits that help me learn quickly, communicate clearly in code reviews, and stay dependable on team projects.",
+      "items": [
+        { "name": "Problem Solving", "level": 84 },
+        { "name": "Team Collaboration", "level": 82 },
+        { "name": "Fast Learning", "level": 88 },
+        { "name": "Clear Communication", "level": 83 }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "pulseboard-analytics",
+      "title": "Pulseboard Metrics Dashboard",
+      "category": "React",
+      "description": "A responsive metrics dashboard built with React and Tailwind CSS featuring reusable stat cards, category filtering, keyboard-friendly tables, and persisted light/dark theme preferences.",
+      "image": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": ["React", "Tailwind CSS", "Vite", "Context API"],
+      "liveUrl": "https://pulseboard.kehindekuton.dev",
+      "githubUrl": "https://github.com/kehinde-kuton/pulseboard-analytics"
+    },
+    {
+      "id": "verve-commerce-kit",
+      "title": "Verve Storefront App",
+      "category": "React",
+      "description": "Responsive online storefront built in React with custom cart hooks, instant product category filtering, slide-out bag drawer, and mobile-first product grids.",
+      "image": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": ["React", "Custom Hooks", "Tailwind CSS", "REST API"],
+      "liveUrl": "https://verve-shop.kehindekuton.dev",
+      "githubUrl": "https://github.com/kehinde-kuton/verve-commerce-kit"
+    },
+    {
+      "id": "tempo-focus-suite",
+      "title": "Tempo Focus & Task Tracker",
+      "category": "JavaScript",
+      "description": "Vanilla JavaScript productivity web app combining a Pomodoro study timer, task priority list, and localStorage persistence without external frameworks.",
+      "image": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": ["JavaScript", "Web Audio API", "LocalStorage", "CSS Grid"],
+      "liveUrl": "https://tempo-app.kehindekuton.dev",
+      "githubUrl": "https://github.com/kehinde-kuton/tempo-focus-suite"
+    },
+    {
+      "id": "ledgerflow-fx-converter",
+      "title": "LedgerFlow Currency Converter",
+      "category": "JavaScript",
+      "description": "Multi-currency exchange rate calculator powered by asynchronous Fetch API calls, debounced input handling, and clear error/loading feedback states.",
+      "image": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": ["JavaScript", "Fetch API", "SVG Charts", "ARIA Live"],
+      "liveUrl": "https://ledgerflow.kehindekuton.dev",
+      "githubUrl": "https://github.com/kehinde-kuton/ledgerflow-fx"
+    },
+    {
+      "id": "atelier-nord-editorial",
+      "title": "Atelier Nord Studio Landing",
+      "category": "HTML/CSS",
+      "description": "Responsive architecture showcase crafted with semantic HTML5, fluid CSS clamp typography, asymmetrical Grid layouts, and clean keyboard navigation.",
+      "image": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": ["HTML5", "CSS Grid", "Fluid Type", "Accessibility"],
+      "liveUrl": "https://atelier-nord.kehindekuton.dev",
+      "githubUrl": "https://github.com/kehinde-kuton/atelier-nord-editorial"
+    },
+    {
+      "id": "kinetik-ui-components",
+      "title": "Kinetik CSS Component Kit",
+      "category": "HTML/CSS",
+      "description": "Practice pattern library using CSS custom properties, accessible form controls, consistent spacing rules, and light/dark theme variables.",
+      "image": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "tags": ["HTML5", "CSS Variables", "Flexbox", "WCAG AA"],
+      "liveUrl": "https://kinetik-ui.kehindekuton.dev",
+      "githubUrl": "https://github.com/kehinde-kuton/kinetik-ui-components"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2026 — Present",
+      "role": "Junior Frontend Developer (Projects & Freelance)",
+      "company": "Independent & Collaborative Builds",
+      "summary": "Building responsive landing pages and interactive React web apps, practicing clean component composition, API integration, and GitHub pull-request workflows."
+    },
+    {
+      "year": "Mid 2026",
+      "role": "Frontend Development Track",
+      "company": "Frontend Bootcamp & Mentored Cohorts",
+      "summary": "Completed structured projects covering JavaScript (ES6+), React hooks, Tailwind CSS, responsive breakpoints, and browser debugging with Chrome DevTools."
+    },
+    {
+      "year": "Early 2026",
+      "role": "Foundations in HTML, CSS & JavaScript",
+      "company": "Self-Directed Web Foundations",
+      "summary": "Learned semantic HTML5, CSS Flexbox and Grid, DOM manipulation, and Git basics by shipping small daily UI challenges and static websites."
+    }
+  ],
+  "articles": [
+    {
+      "id": "responsive-layouts-with-grid-and-flex",
+      "title": "How I Choose Between CSS Flexbox and CSS Grid",
+      "date": "Feb 12, 2026",
+      "readTime": "4 min read",
+      "tag": "CSS",
+      "excerpt": "Practical rules of thumb I picked up while building multi-column cards, navbars, and responsive page sections without layout bugs.",
+      "content": "When aligning items along a single row or column—like navigation bars, badge lists, or button groups—Flexbox keeps spacing predictable with minimal code. For two-dimensional page sections such as project grids and bento layouts, CSS Grid lets you define clean column tracks and consistent gaps across mobile and desktop breakpoints."
+    },
+    {
+      "id": "explicit-ui-states-in-react",
+      "title": "Handling Loading and Error States Cleanly in React",
+      "date": "Jan 18, 2026",
+      "readTime": "4 min read",
+      "tag": "React",
+      "excerpt": "Moving away from tangled boolean flags toward a single status value makes forms and fetch requests much easier to debug.",
+      "content": "Combining separate isLoading, isError, and isSuccess booleans can easily leave stale error messages next to fresh data. Using a single status string ('idle' | 'submitting' | 'success' | 'error') makes form and API transitions clear, simplifies aria-live feedback, and keeps JSX readable."
+    },
+    {
+      "id": "css-tokens-and-theme-persistence",
+      "title": "Saving Light & Dark Theme Preferences with LocalStorage",
+      "date": "Jan 22, 2026",
+      "readTime": "3 min read",
+      "tag": "JavaScript",
+      "excerpt": "A beginner-friendly walkthrough of pairing CSS custom properties with a React hook so visitors keep their preferred theme on reload.",
+      "content": "Defining semantic CSS variables and toggling a root class makes light and dark theme switching straightforward. Reading the saved preference from localStorage—and falling back to prefers-color-scheme—ensures every section stays readable and consistent across visits."
+    }
+  ],
+  "socials": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/kehinde-kuton",
+      "handle": "@kehinde-kuton"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/kehinde-kuton",
+      "handle": "in/kehinde-kuton"
+    },
+    {
+      "name": "X / Twitter",
+      "url": "https://x.com/kehinde_kuton",
+      "handle": "@kehinde_kuton"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "tunde-adeyemi",
+      "name": "Tunde Adeyemi",
+      "role": "Frontend Mentor, Bootcamp Cohort",
+      "rating": 5,
+      "quote": "Kehinde Kuton approaches every React assignment with curiosity and care. His component structure is tidy, his CSS layouts hold up on mobile screens, and he takes code review feedback seriously.",
+      "avatar": "/images/portrait.jpg"
+    },
+    {
+      "id": "amara-nwosu",
+      "name": "Amara Nwosu",
+      "role": "Small Business Owner (Demo Client)",
+      "rating": 5,
+      "quote": "Kehinde turned our rough page notes into a fast, responsive website that works smoothly on phones and desktops. Communication was clear from kickoff to launch.",
+      "avatar": "/images/project-2.svg"
+    },
+    {
+      "id": "daniel-mensah",
+      "name": "Daniel Mensah",
+      "role": "Peer Developer, Study Group",
+      "rating": 5,
+      "quote": "Pair-programming with Kehinde is always productive. He debugs JavaScript issues methodically in DevTools and makes sure keyboard navigation and contrast are never overlooked.",
+      "avatar": "/images/portrait.jpg"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What technologies do you use to build websites and apps?",
+      "answer": "My core stack is React, JavaScript (ES6+), HTML5, CSS3, and Tailwind CSS, along with Vite for bundling and Git & GitHub for version control."
+    },
+    {
+      "question": "Are you open to internships and junior frontend roles?",
+      "answer": "Yes! I am actively looking for frontend internships, apprenticeships, and junior developer roles where I can contribute to real products and keep learning from experienced engineers."
+    },
+    {
+      "question": "How do you approach building a new frontend project?",
+      "answer": "I start by planning the layout structure with semantic HTML, building mobile-first styles in Tailwind CSS or CSS Grid, breaking the UI into reusable React components, and testing across screen sizes."
+    },
+    {
+      "question": "Can you work from existing layouts or product specs?",
+      "answer": "Yes. I focus on translating provided wireframes, screenshots, or written specifications into accurate, responsive, and accessible frontend code."
+    },
+    {
+      "question": "What are you currently learning to level up?",
+      "answer": "I am deepening my skills in TypeScript, automated component testing, REST API error handling, and web performance optimization."
+    }
+  ]
+}

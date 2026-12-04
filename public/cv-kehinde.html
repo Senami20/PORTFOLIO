@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kehinde Kuton — Frontend Developer (CV)</title>
+  <style>
+    :root {
+      --bg: #111114;
+      --paper: #ffffff;
+      --ink: #111111;
+      --muted: #555555;
+      --accent: #f05a28;
+      --border: #e4e4e7;
+      --tint: #f7f7f7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      padding: 2rem 1rem 3rem;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      color: #f5f5f7;
+      font-size: 0.9rem;
+    }
+
+    .toolbar a {
+      color: #f05a28;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .print-btn {
+      background: #f05a28;
+      color: #ffffff;
+      border: 0;
+      padding: 0.6rem 1.15rem;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.875rem;
+    }
+
+    .print-btn:hover {
+      background: #d94d1f;
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      border-radius: 14px;
+      padding: 2.5rem 2.75rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .role {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 1rem;
+      margin-top: 0.25rem;
+    }
+
+    .contact {
+      text-align: right;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .contact div + div {
+      margin-top: 0.2rem;
+    }
+
+    section {
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.3rem;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .entry {
+      margin-bottom: 1rem;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .entry-sub {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .skill-box {
+      background: var(--tint);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+    }
+
+    .skill-box h3 {
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .skill-box p {
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 640px) {
+      .sheet {
+        padding: 1.5rem;
+      }
+
+      .contact {
+        text-align: left;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .sheet {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0.5in;
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="/">&larr; Back to Portfolio</a>
+    <button class="print-btn" type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="sheet">
+    <header>
+      <div>
+        <h1>Kehinde Kuton</h1>
+        <div class="role">Frontend Developer</div>
+      </div>
+      <div class="contact">
+        <div>Lagos, Nigeria</div>
+        <div>hello@kehindekuton.dev</div>
+        <div>+234 800 123 4567</div>
+        <div>github.com/kehinde-kuton</div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p>
+        Growing Frontend Developer with 1+ year of hands-on experience building clean, responsive, and accessible web applications using React, JavaScript (ES6+), HTML5, CSS3, and Tailwind CSS. Open to internships, apprenticeships, and junior frontend engineering roles.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience &amp; Learning Journey</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span>Junior Frontend Developer (Projects &amp; Freelance)</span>
+          <span>2026 — Present</span>
+        </div>
+        <div class="entry-sub">Independent &amp; Collaborative Builds</div>
+        <p>Building responsive landing pages and interactive React web apps with reusable components, REST API integration, and GitHub pull-request workflows.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <span>Frontend Development Track</span>
+          <span>Mid 2026</span>
+        </div>
+        <div class="entry-sub">Frontend Bootcamp &amp; Mentored Cohorts</div>
+        <p>Completed structured projects covering JavaScript (ES6+), React hooks, Tailwind CSS, responsive breakpoints, and debugging with Chrome DevTools.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <span>Foundations in HTML, CSS &amp; JavaScript</span>
+          <span>Early 2026</span>
+        </div>
+        <div class="entry-sub">Self-Directed Web Foundations</div>
+        <p>Built semantic HTML5 layouts, CSS Grid &amp; Flexbox interfaces, DOM manipulation exercises, and static web pages using Git.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical &amp; Core Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Frontend</h3>
+          <p>React, JavaScript (ES6+), HTML5 &amp; CSS3, Tailwind CSS, Responsive &amp; Accessible UI</p>
+        </div>
+        <div class="skill-box">
+          <h3>Tools</h3>
+          <p>Git &amp; GitHub, VS Code, Vite, Chrome DevTools, REST APIs (Fetch)</p>
+        </div>
+        <div class="skill-box">
+          <h3>Soft Skills</h3>
+          <p>Problem Solving, Team Collaboration, Fast Learning, Clear Communication</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="entry">
+        <div class="entry-head"><span>Pulseboard Metrics Dashboard</span><span>React &middot; Tailwind CSS &middot; Vite</span></div>
+        <p>Responsive metrics dashboard with composable stat cards, category filtering, keyboard-friendly tables, and persisted theme preferences.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head"><span>Verve Storefront App</span><span>React &middot; Custom Hooks &middot; REST API</span></div>
+        <p>Responsive online storefront featuring custom cart state hooks, instant facet filtering, and a mobile-first product grid.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head"><span>Tempo Focus &amp; Task Tracker</span><span>JavaScript &middot; LocalStorage &middot; CSS Grid</span></div>
+        <p>Vanilla JavaScript productivity workspace combining a Pomodoro study timer, priority task list, and browser storage persistence.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
